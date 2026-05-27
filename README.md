@@ -1,8 +1,8 @@
- Bank Management System 🏦
+🏦 **Bank Management System**
 
 This project helps manage bank operations such as account creation, deposit, withdrawal, balance checking, and account management through a console-based application.
 
-✨ Features
+✨**Features**
  Create New Bank Account
  Deposit Money
  Withdraw Money
@@ -13,27 +13,27 @@ This project helps manage bank operations such as account creation, deposit, wit
  MVC Architecture Implementation
  Database Connectivity using JDBC
  
-🛠️ Technologies Used
+🛠️ **Technologies Used**
  Java
  MySQL
  JDBC
  MVC Architecture
  Eclipse IDE
  
-▶️ How to Run
+▶️ **How to Run**
 Open project in Eclipse
 Configure MySQL database
 Add MySQL JDBC Driver
 Run Main.java
 
-📂 Project Structure
+📂 **Project Structure**
 model → Contains Account Entity Classes
 dao → Database Operations
 controller → Business Logic
 views → User Interaction / Menu
 util → Database Connection Utility
 
-🎯 Purpose
+🎯 **Purpose**
 
 This project was created for learning and practicing:
 
@@ -43,7 +43,9 @@ CRUD Operations
 MVC Design Pattern
 Database Handling
 
-👨‍💻 Author
+
+👨‍💻 **Author**
 
 Pranchal Baghel
-Java Developer & Student
+
+
